@@ -1,0 +1,5 @@
+livekit-agents>=1.2.11
+pipecat-ai[livekit,silero,deepgram,groq,cartesia,playht]>=0.0.95
+ollama>=0.4.7
+python-dotenv>=1.0.1
+psutil>=5.9.8
